@@ -1,0 +1,6 @@
+# Cria o arquivo .gitignore na raiz do projeto
+echo "node_modules/" > .gitignore
+echo "bin/" >> .gitignore
+echo "obj/" >> .gitignore
+echo "*.db-shm" >> .gitignore
+echo "*.db-wal" >> .gitignore

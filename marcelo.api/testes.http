@@ -1,0 +1,24 @@
+### Cadastrar
+POST http://localhost:5169/api/pressao/cadastrar
+Content-Type: application/json
+
+{
+    "nomePaciente": "Ana Souza",
+    "pressaoMaxima": 118,
+    "pressaoMinima": 76
+}
+
+### Listar Todos
+GET http://localhost:5169/api/pressao/listar
+
+### Listar por Classificacao
+GET http://localhost:5169/api/pressao/listarporclassificacao/Normal
+
+### Alterar
+PUT http://localhost:5169/api/pressao/alterar/1
+Content-Type: application/json
+
+{
+    "pressaoMaxima": 135,
+    "pressaoMinima": 85
+}
